@@ -1,7 +1,7 @@
 # 💫 About Me:
 🎯 Passionate about building real-world solutions through code  
-📚 Currently learning React.js, Express.js, PostgreSQL, Kotlin  
-🛠️ Working on a **Community Learning Platform** – a space for peer-to-peer learning  
+📚 Currently learning React.js, Express.js, PostgreSQL, and Kotlin  
+🛠️ Working on **eRTO – Smart RTO Management System**, a platform to digitize vehicle registration, licensing, challan payments, and test slot booking  
 
 ---
 
